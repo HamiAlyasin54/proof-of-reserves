@@ -4,9 +4,9 @@ go 1.17
 
 require (
 	github.com/Conflux-Chain/go-conflux-sdk v1.5.3
-	github.com/btcsuite/btcd v0.23.4
+	github.com/btcsuite/btcd v0.24.2
 	github.com/btcsuite/btcd/btcec/v2 v2.3.1
-	github.com/btcsuite/btcd/chaincfg/chainhash v1.0.1
+	github.com/btcsuite/btcd/chaincfg/chainhash v1.1.0
 	github.com/dchest/blake2b v1.0.0
 	github.com/decred/dcrd/dcrec/secp256k1/v4 v4.1.0
 	github.com/ethereum/go-ethereum v1.10.26
@@ -74,5 +74,4 @@ require (
 require (
 	github.com/lestrrat-go/strftime v1.0.6 // indirect
 	github.com/schollz/progressbar/v3 v3.13.1
-	github.com/stretchr/testify v1.8.2 // indirect
 )
